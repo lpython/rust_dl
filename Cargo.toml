@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "regressor-in-rust",
+    "regressor-in-rust-smartcore",
+]
